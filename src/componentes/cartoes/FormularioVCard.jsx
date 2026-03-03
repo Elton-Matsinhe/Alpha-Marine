@@ -305,7 +305,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="text"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="Ex: João Silva"
           />
           {errors.nomeCompleto && (
@@ -330,7 +330,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="email"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="exemplo@empresa.com"
           />
           {errors.email && (
@@ -355,7 +355,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="tel"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="+55 11 99999-9999"
           />
           {errors.telefone && (
@@ -380,7 +380,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="text"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="Nome da Empresa"
           />
           {errors.empresa && (
@@ -399,7 +399,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
           <input
             {...register("cargo")}
             type="text"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="Ex: Desenvolvedor Full Stack"
           />
         </div>
@@ -413,7 +413,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
           <input
             {...register("cidade")}
             type="text"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="Ex: São Paulo"
           />
         </div>
@@ -427,7 +427,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
           <input
             {...register("localizacao")}
             type="text"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="Ex: Av. Paulista, 1000"
           />
         </div>
@@ -447,7 +447,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="url"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="https://www.exemplo.com"
           />
           {errors.website && (
@@ -472,7 +472,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="url"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="https://linkedin.com/in/usuario"
           />
           {errors.linkedin && (
@@ -496,7 +496,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="tel"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             placeholder="+55 11 99999-9999"
           />
           {errors.whatsapp && (
@@ -526,7 +526,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               },
             })}
             type="text"
-            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all mb-3"
+            className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all mb-3"
             placeholder="https://exemplo.com/foto.jpg ou faça upload abaixo"
             onChange={(e) => {
               const valor = e.target.value;
@@ -549,11 +549,11 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               accept="image/*"
               onChange={handleFotoChange}
               disabled={comprimindoImagem}
-              className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-[#106a37] file:text-white hover:file:bg-[#0d5a2c] disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-[#ef4607] file:text-white hover:file:bg-[#c93a06] disabled:opacity-50 disabled:cursor-not-allowed"
             />
             <span className="absolute text-xs text-gray-500 mt-1">
               {comprimindoImagem ? (
-                <span className="text-[#106a37] font-medium">Comprimindo imagem... Aguarde</span>
+                <span className="text-[#ef4607] font-medium">Comprimindo imagem... Aguarde</span>
               ) : (
                 "Formatos aceitos: PNG, JPG, JPEG, GIF, WEBP (será comprimido automaticamente)"
               )}
@@ -565,7 +565,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
               <img
                 src={fotoPreview}
                 alt="Preview"
-                className="w-32 h-32 rounded-full object-cover border-4 border-[#106a37] shadow-lg"
+                className="w-32 h-32 rounded-full object-cover border-4 border-[#ef4607] shadow-lg"
                 onError={() => {
                   setFotoPreview("");
                   setValue("fotoPerfil", "");
@@ -601,7 +601,7 @@ const FormularioVCard = ({ funcionarioExistente, onSalvar, onCancelar }) => {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="relative px-6 py-3 rounded-lg bg-gradient-to-r from-[#106a37] to-[#0d5a2f] text-white transition-all duration-300 ease-out font-medium shadow-lg hover:shadow-2xl hover:-translate-y-1 hover:scale-[1.03] hover:from-[#17a05a] hover:to-[#0f7a3e] active:scale-95 focus:outline-none focus:ring-4 focus:ring-[#106a37]/40 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:hover:scale-100"
+          className="relative px-6 py-3 rounded-lg bg-gradient-to-r from-[#ef4607] to-[#c93a06] text-white transition-all duration-300 ease-out font-medium shadow-lg hover:shadow-2xl hover:-translate-y-1 hover:scale-[1.03] hover:from-[#17a05a] hover:to-[#c93a06] active:scale-95 focus:outline-none focus:ring-4 focus:ring-[#ef4607]/40 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:hover:scale-100"
         >
           {isSubmitting ? (
             <span className="flex items-center gap-2">

@@ -230,7 +230,7 @@ const Funcionarios = () => {
       {/* Cabeçalho */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h1 className="text-4xl font-bold mb-2 text-[#106a37]">
+          <h1 className="text-4xl font-bold mb-2 text-[#ef4607]">
             Funcionários
           </h1>
           <p className="text-gray-600">
@@ -254,7 +254,7 @@ const Funcionarios = () => {
           </button>
           <Link
             to="/criar"
-            className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#106a37] to-[#0d5a2c] text-white rounded-lg hover:from-[#0d5a2c] hover:to-[#0a4a23] transition-all shadow-lg hover:shadow-xl font-medium"
+            className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#ef4607] to-[#c93a06] text-white rounded-lg hover:from-[#c93a06] hover:to-[#0a4a23] transition-all shadow-lg hover:shadow-xl font-medium"
           >
             <FiPlus />
             Novo Funcionário
@@ -267,7 +267,7 @@ const Funcionarios = () => {
         <div className="bg-white rounded-xl shadow-lg p-6 animate-slide-down">
           <div className="flex justify-between items-center mb-6">
             <h3 className="text-lg font-semibold text-gray-800 flex items-center gap-2">
-              <FiFilter className="text-[#106a37]" />
+              <FiFilter className="text-[#ef4607]" />
               Filtros Avançados
             </h3>
             <div className="flex gap-2">
@@ -297,7 +297,7 @@ const Funcionarios = () => {
                   setCampoBusca(e.target.value);
                   setPaginaAtual(1);
                 }}
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#106a37] focus:border-transparent"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ef4607] focus:border-transparent"
               >
                 <option value="todos">Todos os campos</option>
                 <option value="nome">Nome</option>
@@ -318,7 +318,7 @@ const Funcionarios = () => {
                   setFiltroAtivo(e.target.value);
                   setPaginaAtual(1);
                 }}
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#106a37] focus:border-transparent"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ef4607] focus:border-transparent"
               >
                 <option value="todos">Todos os funcionários</option>
                 <option value="comEmpresa">Com empresa</option>
@@ -340,7 +340,7 @@ const Funcionarios = () => {
                   setOrdenacao(e.target.value);
                   setPaginaAtual(1);
                 }}
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#106a37] focus:border-transparent"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ef4607] focus:border-transparent"
               >
                 <option value="nome">Nome (A-Z)</option>
                 <option value="dataRecente">Mais recentes</option>
@@ -364,7 +364,7 @@ const Funcionarios = () => {
               setBusca(e.target.value);
               setPaginaAtual(1);
             }}
-            className="w-full pl-10 pr-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+            className="w-full pl-10 pr-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
           />
         </div>
 
@@ -388,18 +388,18 @@ const Funcionarios = () => {
 
           <div className="flex flex-wrap gap-2">
             {busca && (
-              <span className="bg-[#106a37]/10 text-[#106a37] px-3 py-1 rounded-full text-sm flex items-center gap-1">
+              <span className="bg-[#ef4607]/10 text-[#ef4607] px-3 py-1 rounded-full text-sm flex items-center gap-1">
                 Busca: "{busca}"
                 <button
                   onClick={() => setBusca("")}
-                  className="ml-1 hover:text-[#0d5a2c]"
+                  className="ml-1 hover:text-[#c93a06]"
                 >
                   <FiX size={14} />
                 </button>
               </span>
             )}
             {filtroAtivo !== "todos" && (
-              <span className="bg-[#106a37]/10 text-[#106a37] px-3 py-1 rounded-full text-sm flex items-center gap-1">
+              <span className="bg-[#ef4607]/10 text-[#ef4607] px-3 py-1 rounded-full text-sm flex items-center gap-1">
                 {filtroAtivo === "comEmpresa"
                   ? "Com empresa"
                   : filtroAtivo === "semEmpresa"
@@ -413,7 +413,7 @@ const Funcionarios = () => {
                           : "Sem telefone"}
                 <button
                   onClick={() => setFiltroAtivo("todos")}
-                  className="ml-1 hover:text-[#0d5a2c]"
+                  className="ml-1 hover:text-[#c93a06]"
                 >
                   <FiX size={14} />
                 </button>
@@ -502,7 +502,7 @@ const Funcionarios = () => {
                                 }}
                               />
                             ) : null}
-                            <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#106a37] to-[#0d5a2c] flex items-center justify-center text-white font-bold shadow-sm">
+                            <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#ef4607] to-[#c93a06] flex items-center justify-center text-white font-bold shadow-sm">
                               {funcionario.nomeCompleto
                                 ?.charAt(0)
                                 .toUpperCase() || "?"}
@@ -520,7 +520,7 @@ const Funcionarios = () => {
                         </td>
                         <td className="py-4 px-6">
                           <div
-                            className={`px-3 py-1.5 rounded-full text-sm font-medium ${funcionario.empresa ? "bg-[#106a37]/10 text-[#106a37]" : "bg-gray-100 text-gray-600"}`}
+                            className={`px-3 py-1.5 rounded-full text-sm font-medium ${funcionario.empresa ? "bg-[#ef4607]/10 text-[#ef4607]" : "bg-gray-100 text-gray-600"}`}
                           >
                             {funcionario.empresa || "Não definida"}
                           </div>
@@ -568,7 +568,7 @@ const Funcionarios = () => {
                             </button>
                             <button
                               onClick={() => handleVerQRCode(funcionario)}
-                              className="p-2 text-[#106a37] hover:bg-[#106a37]/10 rounded-lg transition-all duration-200 hover:scale-105"
+                              className="p-2 text-[#ef4607] hover:bg-[#ef4607]/10 rounded-lg transition-all duration-200 hover:scale-105"
                               title="Ver QR Code"
                             >
                               <FiEye size={18} />
@@ -600,7 +600,7 @@ const Funcionarios = () => {
                           {!busca && filtroAtivo === "todos" && (
                             <Link
                               to="/criar"
-                              className="mt-4 px-4 py-2 bg-[#106a37] text-white rounded-lg hover:bg-[#0d5a2c] transition-all text-sm font-medium"
+                              className="mt-4 px-4 py-2 bg-[#ef4607] text-white rounded-lg hover:bg-[#c93a06] transition-all text-sm font-medium"
                             >
                               Criar Primeiro Funcionário
                             </Link>
@@ -636,7 +636,7 @@ const Funcionarios = () => {
                     <button
                       onClick={() => mudarPagina(paginaAtual - 1)}
                       disabled={paginaAtual === 1}
-                      className={`p-2 rounded-lg ${paginaAtual === 1 ? "text-gray-400 cursor-not-allowed" : "text-gray-700 hover:bg-gray-100 hover:text-[#106a37]"}`}
+                      className={`p-2 rounded-lg ${paginaAtual === 1 ? "text-gray-400 cursor-not-allowed" : "text-gray-700 hover:bg-gray-100 hover:text-[#ef4607]"}`}
                     >
                       <FiChevronLeft size={20} />
                     </button>
@@ -661,8 +661,8 @@ const Funcionarios = () => {
                             onClick={() => mudarPagina(paginaNumero)}
                             className={`w-10 h-10 rounded-lg font-medium transition-all duration-200 ${
                               paginaNumero === paginaAtual
-                                ? "bg-[#106a37] text-white shadow-md"
-                                : "text-gray-700 hover:bg-gray-100 hover:text-[#106a37]"
+                                ? "bg-[#ef4607] text-white shadow-md"
+                                : "text-gray-700 hover:bg-gray-100 hover:text-[#ef4607]"
                             }`}
                           >
                             {paginaNumero}
@@ -674,7 +674,7 @@ const Funcionarios = () => {
                     <button
                       onClick={() => mudarPagina(paginaAtual + 1)}
                       disabled={paginaAtual === totalPaginas}
-                      className={`p-2 rounded-lg ${paginaAtual === totalPaginas ? "text-gray-400 cursor-not-allowed" : "text-gray-700 hover:bg-gray-100 hover:text-[#106a37]"}`}
+                      className={`p-2 rounded-lg ${paginaAtual === totalPaginas ? "text-gray-400 cursor-not-allowed" : "text-gray-700 hover:bg-gray-100 hover:text-[#ef4607]"}`}
                     >
                       <FiChevronRight size={20} />
                     </button>

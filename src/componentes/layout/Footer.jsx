@@ -20,16 +20,16 @@ const Footer = () => {
             <h3 className="text-lg font-bold mb-4">Contato</h3>
             <ul className="space-y-2 text-sm text-gray-400">
               <li className="flex items-center gap-2">
-                <FiMail className="w-4 h-4" />
-                info@imperialinsurance-mz.com
+                <FiMail className="w-4 h-4 text-[#ef4607]" />
+                <a href="mailto:info@alpha-mcs.co.mz" className="hover:text-[#ef4607] transition-colors">info@alpha-mcs.co.mz</a>
               </li>
               <li className="flex items-center gap-2">
-                <FiPhone className="w-4 h-4" />
-                (+258) 841644096
+                <FiPhone className="w-4 h-4 text-[#ef4607]" />
+                <a href="tel:+258849468260" className="hover:text-[#ef4607] transition-colors">+258 849468260</a>
               </li>
               <li className="flex items-center gap-2">
-                <FiMapPin className="w-4 h-4" />
-                Av. Kenneth Kaunda, N°806 (Sede) Maputo - Moçambique
+                <FiMapPin className="w-4 h-4 text-[#ef4607]" />
+                Rua Anibal Aleluia Nr.66 Cidade de Maputo, Bairro da Coop
               </li>
             </ul>
           </div>
@@ -39,17 +39,17 @@ const Footer = () => {
             <h3 className="text-lg font-bold mb-4">Links Úteis</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                <a href="#" className="text-gray-400 hover:text-[#ef4607] transition-colors">
                   Documentação
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                <a href="#" className="text-gray-400 hover:text-[#ef4607] transition-colors">
                   Suporte
                 </a>
               </li>
               <li>
-                <a href="#" className="text-gray-400 hover:text-white transition-colors">
+                <a href="#" className="text-gray-400 hover:text-[#ef4607] transition-colors">
                   Privacidade
                 </a>
               </li>
@@ -70,7 +70,7 @@ const Footer = () => {
             
             {/* Segunda parte */}
             <div>
-              <p>© Desenvolvido pelo Departamento de IT.</p>
+              <p>Created by <a href="https://saviltech.com/" target="_blank" rel="noopener noreferrer" className="text-[#ef4607] hover:underline font-medium">SavilTech & Serviços LDA</a></p>
             </div>
           </div>
         </div>

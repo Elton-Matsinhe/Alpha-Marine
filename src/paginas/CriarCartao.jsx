@@ -71,7 +71,7 @@ const CriarCartao = () => {
           <FiArrowLeft className="text-2xl" />
         </button>
         <div>
-          <h1 className="text-4xl font-bold mb-2 text-[#106a37]">
+          <h1 className="text-4xl font-bold mb-2 text-[#ef4607]">
             Criar Novo Cartão
           </h1>
           <p className="text-gray-600">
@@ -86,12 +86,12 @@ const CriarCartao = () => {
         <div className="bg-white rounded-xl shadow-lg p-6">
           {carregando ? (
             <div className="text-center py-12">
-              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#106a37] mx-auto mb-4"></div>
+              <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#ef4607] mx-auto mb-4"></div>
               <p className="text-gray-600">Salvando funcionário...</p>
             </div>
           ) : mostrarQRCode && funcionarioCriado ? (
             <div className="text-center py-8">
-              <FiCheckCircle className="text-green-500 text-6xl mx-auto mb-4" />
+              <FiCheckCircle className="text-[#ef4607] text-6xl mx-auto mb-4" />
               <h2 className="text-2xl font-bold text-gray-800 mb-2">
                 Funcionário Cadastrado!
               </h2>

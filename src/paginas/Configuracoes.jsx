@@ -6,7 +6,7 @@ const Configuracoes = () => {
   return (
     <div className="space-y-6 animate-fade-in">
       <div>
-        <h1 className="text-4xl font-bold mb-2 text-[#106a37]">
+        <h1 className="text-4xl font-bold mb-2 text-[#ef4607]">
           Configurações
         </h1>
         <p className="text-gray-600">
@@ -34,8 +34,8 @@ const Configuracoes = () => {
         {/* Segurança */}
         <div className="bg-white rounded-xl shadow-lg p-6">
           <div className="flex items-center gap-4 mb-4">
-            <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
-              <FiLock className="text-green-600 text-2xl" />
+            <div className="w-12 h-12 bg-[#ef4607]/10 rounded-lg flex items-center justify-center">
+              <FiLock className="text-[#ef4607] text-2xl" />
             </div>
             <div>
               <h3 className="font-bold text-lg">Segurança</h3>

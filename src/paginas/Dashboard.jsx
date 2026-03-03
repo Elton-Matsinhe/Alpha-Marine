@@ -135,7 +135,7 @@ const Dashboard = () => {
       {/* Cabeçalho com botão de atualizar */}
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
         <div>
-          <h1 className="text-4xl font-bold mb-2 text-[#106a37]">Dashboard</h1>
+          <h1 className="text-4xl font-bold mb-2 text-[#ef4607]">Sistema de Cartão Digital</h1>
           <p className="text-gray-600">
             Visão geral do sistema de cartões de visita digital
           </p>
@@ -164,8 +164,8 @@ const Dashboard = () => {
                 {estatisticasLocais.totalFuncionarios}
               </p>
             </div>
-            <div className="w-12 h-12 bg-[#106a37]/10 rounded-lg flex items-center justify-center">
-              <FiUsers className="text-[#106a37] text-2xl" />
+            <div className="w-12 h-12 bg-[#ef4607]/10 rounded-lg flex items-center justify-center">
+              <FiUsers className="text-[#ef4607] text-2xl" />
             </div>
           </div>
           <div className="mt-4 pt-4 border-t border-gray-100">
@@ -191,8 +191,8 @@ const Dashboard = () => {
                   : "0% do total"}
               </p>
             </div>
-            <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
-              <FiImage className="text-green-600 text-2xl" />
+            <div className="w-12 h-12 bg-[#ef4607]/10 rounded-lg flex items-center justify-center">
+              <FiImage className="text-[#ef4607] text-2xl" />
             </div>
           </div>
         </div>
@@ -243,7 +243,7 @@ const Dashboard = () => {
         <div className="flex flex-wrap gap-4">
           <Link
             to="/criar"
-            className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#106a37] to-[#0d5a2c] text-white rounded-lg hover:from-[#0d5a2c] hover:to-[#0a4a23] transition-all shadow-lg hover:shadow-xl font-medium"
+            className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-[#ef4607] to-[#c93a06] text-white rounded-lg hover:from-[#c93a06] hover:to-[#a32e05] transition-all shadow-lg hover:shadow-xl font-medium"
           >
             <FiPlus />
             Criar Novo Cartão
@@ -288,7 +288,7 @@ const Dashboard = () => {
             </h2>
             <Link
               to="/funcionarios"
-              className="text-sm text-[#106a37] hover:text-[#0d5a2c] font-medium"
+              className="text-sm text-[#ef4607] hover:text-[#c93a06] font-medium"
             >
               Ver todos →
             </Link>
@@ -303,7 +303,7 @@ const Dashboard = () => {
                   <img
                     src={funcionario.fotoPerfil}
                     alt={funcionario.nomeCompleto || "Funcionário"}
-                    className="w-12 h-12 rounded-full object-cover border-2 border-white group-hover:border-[#106a37]/20 transition-all"
+                    className="w-12 h-12 rounded-full object-cover border-2 border-white group-hover:border-[#ef4607]/20 transition-all"
                     onError={(e) => {
                       e.target.style.display = "none";
                       if (e.target.nextElementSibling) {
@@ -312,7 +312,7 @@ const Dashboard = () => {
                     }}
                   />
                 ) : (
-                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#106a37] to-[#0d5a2c] flex items-center justify-center text-white font-bold group-hover:scale-105 transition-transform">
+                  <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#ef4607] to-[#c93a06] flex items-center justify-center text-white font-bold group-hover:scale-105 transition-transform">
                     {(funcionario?.nomeCompleto || "?").charAt(0).toUpperCase()}
                   </div>
                 )}
@@ -333,7 +333,7 @@ const Dashboard = () => {
                 </div>
                 <Link
                   to={`/funcionarios?verQR=${funcionario?.id || funcionario?._id || ""}`}
-                  className="px-4 py-2 bg-[#106a37] text-white rounded-lg hover:bg-[#0d5a2c] transition-all text-sm font-medium whitespace-nowrap"
+                  className="px-4 py-2 bg-[#ef4607] text-white rounded-lg hover:bg-[#c93a06] transition-all text-sm font-medium whitespace-nowrap"
                 >
                   Ver QR Code
                 </Link>
@@ -351,7 +351,7 @@ const Dashboard = () => {
             <p className="text-gray-500">Nenhum funcionário cadastrado ainda</p>
             <Link
               to="/criar"
-              className="inline-block mt-4 px-6 py-2 bg-[#106a37] text-white rounded-lg hover:bg-[#0d5a2c] transition-all font-medium"
+              className="inline-block mt-4 px-6 py-2 bg-[#ef4607] text-white rounded-lg hover:bg-[#c93a06] transition-all font-medium"
             >
               Criar Primeiro Funcionário
             </Link>
@@ -360,7 +360,7 @@ const Dashboard = () => {
       )}
 
       {/* Informações */}
-      <div className="bg-gradient-to-r from-[#106a37] to-[#0d5a2c] rounded-xl shadow-lg p-6 text-white">
+      <div className="bg-gradient-to-r from-[#ef4607] to-[#c93a06] rounded-xl shadow-lg p-6 text-white">
         <h2 className="text-2xl font-bold mb-2">Como Funciona?</h2>
         <p className="mb-4 opacity-90">
           Crie cartões de visita digitais para seus funcionários. Cada cartão

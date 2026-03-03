@@ -79,7 +79,7 @@ const Ajuda = () => {
 
       <div className="space-y-6 animate-fade-in">
         <div>
-          <h1 className="text-4xl font-bold mb-2 text-[#106a37]">
+          <h1 className="text-4xl font-bold mb-2 text-[#ef4607]">
             Ajuda e Suporte
           </h1>
           <p className="text-gray-600">
@@ -130,8 +130,8 @@ const Ajuda = () => {
           {/* Suporte WhatsApp */}
           <div className="bg-white rounded-xl shadow-lg p-6">
             <div className="flex items-center gap-4 mb-4">
-              <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center">
-                <FiMessageCircle className="text-green-600 text-2xl" />
+              <div className="w-12 h-12 bg-[#ef4607]/10 rounded-lg flex items-center justify-center">
+                <FiMessageCircle className="text-[#ef4607] text-2xl" />
               </div>
               <div>
                 <h3 className="font-bold text-lg">Suporte</h3>
@@ -143,7 +143,7 @@ const Ajuda = () => {
             </p>
             <button 
               onClick={handleSuporteClick}
-              className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-all text-sm font-medium flex items-center gap-2"
+              className="px-4 py-2 bg-[#ef4607] text-white rounded-lg hover:bg-[#c93a06] transition-all text-sm font-medium flex items-center gap-2"
             >
               Abrir Chat no WhatsApp
               <FiExternalLink />

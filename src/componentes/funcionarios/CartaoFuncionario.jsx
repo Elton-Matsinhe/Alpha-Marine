@@ -63,7 +63,7 @@ const CartaoFuncionario = ({ funcionario, onEditar, onVerQRCode }) => {
             )}
             {funcionario.telefone && (
               <p className="flex items-center gap-2">
-                <FiPhone className="text-green-500" />
+                <FiPhone className="text-[#ef4607]" />
                 {funcionario.telefone}
               </p>
             )}

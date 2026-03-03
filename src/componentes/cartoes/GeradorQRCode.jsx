@@ -28,7 +28,7 @@ const GeradorQRCode = ({ funcionario }) => {
   const [copiado, setCopiado] = useState(false);
   const [qrTipo, setQrTipo] = useState("vcard"); // vcard ou mecard
   const [loading, setLoading] = useState(false);
-  const [qrCor, setQrCor] = useState("#106a37");
+  const [qrCor, setQrCor] = useState("#ef4607");
   const svgRef = useRef(null);
 
   if (!funcionario) {
@@ -206,7 +206,7 @@ const GeradorQRCode = ({ funcionario }) => {
   return (
     <div className="bg-white rounded-xl shadow-xl p-6 lg:p-8 animate-scale-in">
       <div className="text-center mb-6">
-        <h3 className="text-2xl font-bold text-[#106a37] mb-2">
+        <h3 className="text-2xl font-bold text-[#ef4607] mb-2">
           QR Code do Cartão
         </h3>
         <p className="text-gray-600">
@@ -260,7 +260,7 @@ const GeradorQRCode = ({ funcionario }) => {
                     onClick={() => setQrTipo("vcard")}
                     className={`flex-1 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                       qrTipo === "vcard"
-                        ? "bg-[#106a37] text-white shadow-md"
+                        ? "bg-[#ef4607] text-white shadow-md"
                         : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                     }`}
                   >
@@ -270,7 +270,7 @@ const GeradorQRCode = ({ funcionario }) => {
                     onClick={() => setQrTipo("mecard")}
                     className={`flex-1 px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                       qrTipo === "mecard"
-                        ? "bg-[#106a37] text-white shadow-md"
+                        ? "bg-[#ef4607] text-white shadow-md"
                         : "bg-gray-100 text-gray-700 hover:bg-gray-200"
                     }`}
                   >
@@ -285,7 +285,7 @@ const GeradorQRCode = ({ funcionario }) => {
                   Cor do QR Code
                 </label>
                 <div className="flex gap-2">
-                  {["#106a37", "#000000", "#1e40af", "#7c3aed", "#dc2626"].map(
+                  {["#ef4607", "#000000", "#1e40af", "#7c3aed", "#dc2626"].map(
                     (cor) => (
                       <button
                         key={cor}
@@ -295,7 +295,7 @@ const GeradorQRCode = ({ funcionario }) => {
                         }`}
                         style={{ backgroundColor: cor }}
                         title={
-                          cor === "#106a37"
+                          cor === "#ef4607"
                             ? "Verde padrão"
                             : cor === "#000000"
                               ? "Preto"
@@ -331,7 +331,7 @@ const GeradorQRCode = ({ funcionario }) => {
             <button
               onClick={handleDownloadQRCode}
               disabled={loading}
-              className="flex items-center justify-center gap-2 px-4 py-3 bg-[#106a37] text-white rounded-lg hover:bg-[#0d5a2c] transition-all shadow hover:shadow-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed"
+              className="flex items-center justify-center gap-2 px-4 py-3 bg-[#ef4607] text-white rounded-lg hover:bg-[#c93a06] transition-all shadow hover:shadow-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {loading ? (
                 <FiRefreshCw className="animate-spin" />
@@ -343,7 +343,7 @@ const GeradorQRCode = ({ funcionario }) => {
 
             <button
               onClick={handleDownloadVCard}
-              className="flex items-center justify-center gap-2 px-4 py-3 bg-white border border-[#106a37] text-[#106a37] rounded-lg hover:bg-[#106a37]/10 transition-all font-medium"
+              className="flex items-center justify-center gap-2 px-4 py-3 bg-white border border-[#ef4607] text-[#ef4607] rounded-lg hover:bg-[#ef4607]/10 transition-all font-medium"
             >
               <FiDownload />
               Baixar vCard
@@ -353,11 +353,11 @@ const GeradorQRCode = ({ funcionario }) => {
               onClick={handleCopiarVCard}
               className={`flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-medium transition-all ${
                 copiado
-                  ? "bg-green-100 text-green-700 border border-green-300"
+                  ? "bg-[#ef4607]/10 text-[#ef4607] border border-[#ef4607]/30"
                   : "bg-white border border-gray-300 text-gray-700 hover:bg-gray-50"
               }`}
             >
-              {copiado ? <FiCheck className="text-green-500" /> : <FiCopy />}
+              {copiado ? <FiCheck className="text-[#ef4607]" /> : <FiCopy />}
               {copiado ? "Copiado!" : "Copiar vCard"}
             </button>
 
@@ -382,15 +382,15 @@ const GeradorQRCode = ({ funcionario }) => {
         {/* Informações do Funcionário */}
         <div className="bg-gradient-to-br from-gray-50 to-white rounded-xl p-6 border border-gray-200">
           <h4 className="font-bold text-lg text-gray-800 mb-4 flex items-center gap-2">
-            <FiUser className="text-[#106a37]" />
+            <FiUser className="text-[#ef4607]" />
             Informações do Contato
           </h4>
 
           <div className="space-y-3">
             {/* Nome */}
             <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-              <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                <FiUser className="text-[#106a37]" />
+              <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                <FiUser className="text-[#ef4607]" />
               </div>
               <div className="min-w-0 flex-1">
                 <p className="text-sm text-gray-600">Nome</p>
@@ -403,8 +403,8 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* Empresa */}
             {funcionario.empresa && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiBriefcase className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiBriefcase className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">Empresa</p>
@@ -418,8 +418,8 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* Cargo */}
             {funcionario.cargo && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiBriefcase className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiBriefcase className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">Cargo</p>
@@ -433,14 +433,14 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* Email */}
             {funcionario.email && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiMail className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiMail className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">Email</p>
                   <a
                     href={`mailto:${funcionario.email}`}
-                    className="font-medium text-[#106a37] hover:text-[#0d5a2c] truncate block"
+                    className="font-medium text-[#ef4607] hover:text-[#c93a06] truncate block"
                   >
                     {funcionario.email}
                   </a>
@@ -451,14 +451,14 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* Telefone */}
             {funcionario.telefone && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiPhone className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiPhone className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">Telefone</p>
                   <a
                     href={`tel:${funcionario.telefone.replace(/\s+/g, "")}`}
-                    className="font-medium text-[#106a37] hover:text-[#0d5a2c] truncate block"
+                    className="font-medium text-[#ef4607] hover:text-[#c93a06] truncate block"
                   >
                     {funcionario.telefone}
                   </a>
@@ -469,8 +469,8 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* Website */}
             {funcionario.website && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiGlobe className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiGlobe className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">Website</p>
@@ -482,7 +482,7 @@ const GeradorQRCode = ({ funcionario }) => {
                     }
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-[#106a37] hover:text-[#0d5a2c] truncate block"
+                    className="font-medium text-[#ef4607] hover:text-[#c93a06] truncate block"
                   >
                     {funcionario.website.replace(/^https?:\/\//, "")}
                   </a>
@@ -493,8 +493,8 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* Localização */}
             {(funcionario.localizacao || funcionario.cidade) && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiMapPin className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiMapPin className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">Localização</p>
@@ -510,8 +510,8 @@ const GeradorQRCode = ({ funcionario }) => {
             {/* WhatsApp */}
             {funcionario.whatsapp && (
               <div className="flex items-center gap-3 p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-all">
-                <div className="w-10 h-10 bg-[#106a37]/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                  <FiMessageCircle className="text-[#106a37]" />
+                <div className="w-10 h-10 bg-[#ef4607]/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <FiMessageCircle className="text-[#ef4607]" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="text-sm text-gray-600">WhatsApp</p>
@@ -519,7 +519,7 @@ const GeradorQRCode = ({ funcionario }) => {
                     href={`https://wa.me/${funcionario.whatsapp.replace(/\D/g, "")}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-medium text-[#106a37] hover:text-[#0d5a2c] truncate block"
+                    className="font-medium text-[#ef4607] hover:text-[#c93a06] truncate block"
                   >
                     {funcionario.whatsapp}
                   </a>
@@ -532,7 +532,7 @@ const GeradorQRCode = ({ funcionario }) => {
           <div className="mt-6 pt-6 border-t border-gray-200">
             <div className="flex items-center justify-between">
               <span className="text-sm text-gray-600">Status:</span>
-              <span className="px-3 py-1 bg-green-100 text-green-800 rounded-full text-xs font-medium">
+              <span className="px-3 py-1 bg-[#ef4607]/10 text-[#ef4607] rounded-full text-xs font-medium">
                 Ativo
               </span>
             </div>

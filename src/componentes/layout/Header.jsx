@@ -212,7 +212,7 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
   const getCorPorTipo = (tipo) => {
     switch(tipo) {
       case 'sucesso':
-        return { bg: 'bg-green-100', text: 'text-green-600', border: 'border-green-500' };
+        return { bg: 'bg-[#ef4607]/10', text: 'text-[#ef4607]', border: 'border-[#ef4607]' };
       case 'alerta':
         return { bg: 'bg-yellow-100', text: 'text-yellow-600', border: 'border-yellow-500' };
       case 'info':
@@ -266,10 +266,10 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
           {/* Saudação e Hora */}
           <div className="text-left">
             <p className="text-lg font-semibold text-gray-800">
-              {getSaudacao()}, <span className="text-[#106a37]">Admin</span>
+              {getSaudacao()}, <span className="text-[#ef4607]">Admin</span>
             </p>
             <p className="text-sm text-gray-500 flex items-center gap-1">
-              <span className="text-[#106a37] font-medium">{horaAtual}</span>
+              <span className="text-[#ef4607] font-medium">{horaAtual}</span>
               <span className="hidden sm:inline">•</span>
               <span className="hidden sm:inline">Fuso Horário de Maputo</span>
             </p>
@@ -286,7 +286,7 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
               onChange={handleBusca}
               onKeyPress={handleKeyPress}
               placeholder="Buscar funcionários, cartões, empresas..."
-              className="w-full pl-10 pr-10 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+              className="w-full pl-10 pr-10 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
               aria-label="Campo de busca"
             />
             {busca && (
@@ -345,7 +345,7 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
                       {notificacoesNaoLidas > 0 && (
                         <button
                           onClick={marcarTodasComoLidas}
-                          className="text-sm text-[#106a37] hover:text-[#0d5a2c] font-medium px-2 py-1 hover:bg-[#106a37]/5 rounded transition-colors"
+                          className="text-sm text-[#ef4607] hover:text-[#c93a06] font-medium px-2 py-1 hover:bg-[#ef4607]/5 rounded transition-colors"
                         >
                           Marcar todas
                         </button>
@@ -401,7 +401,7 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
                                   {!notif.lida && (
                                     <button
                                       onClick={() => marcarComoLida(notif.id)}
-                                      className="text-xs text-[#106a37] hover:text-[#0d5a2c] font-medium px-2 py-1 hover:bg-[#106a37]/5 rounded transition-colors"
+                                      className="text-xs text-[#ef4607] hover:text-[#c93a06] font-medium px-2 py-1 hover:bg-[#ef4607]/5 rounded transition-colors"
                                     >
                                       Marcar lida
                                     </button>
@@ -435,7 +435,7 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
                         navigate('/notificacoes');
                         setMostrarNotificacoes(false);
                       }}
-                      className="w-full text-center text-sm text-[#106a37] hover:text-[#0d5a2c] font-medium py-2 hover:bg-[#106a37]/5 rounded-lg transition-colors"
+                      className="w-full text-center text-sm text-[#ef4607] hover:text-[#c93a06] font-medium py-2 hover:bg-[#ef4607]/5 rounded-lg transition-colors"
                     >
                       Ver histórico completo
                     </button>
@@ -453,10 +453,10 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
               aria-label="Menu do usuário"
             >
               <div className="text-right hidden sm:block">
-                <p className="text-sm font-medium text-gray-800">Departamento de IT</p>
-                <p className="text-xs text-gray-500 truncate max-w-[120px]">info@imperialinsurance-mz.com</p>
+                <p className="text-sm font-medium text-gray-800">Alpha Marine</p>
+                <p className="text-xs text-gray-500 truncate max-w-[120px]">info@alpha-mcs.co.mz</p>
               </div>
-              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#106a37] to-[#0d5a2c] flex items-center justify-center text-white font-semibold cursor-pointer hover:shadow-lg transition-shadow shadow-md hover:shadow-xl">
+              <div className="w-10 h-10 rounded-full bg-[#ef4607] flex items-center justify-center text-white font-semibold cursor-pointer hover:shadow-lg transition-shadow shadow-md hover:shadow-xl">
                 <FiUser className="w-5 h-5" />
               </div>
             </div>
@@ -466,8 +466,8 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
               <div className="usuario-menu absolute right-0 mt-2 w-56 bg-white rounded-lg shadow-xl border border-gray-200 py-2 z-50 animate-fade-in">
                 <div className="px-4 py-3 border-b border-gray-100 flex justify-between items-center">
                   <div className="min-w-0">
-                    <p className="font-semibold text-gray-800 truncate">Departamento de IT</p>
-                    <p className="text-sm text-gray-500 truncate">info@imperialinsurance-mz.com</p>
+                    <p className="font-semibold text-gray-800 truncate">Alpha Marine</p>
+                    <p className="text-sm text-gray-500 truncate">info@alpha-mcs.co.mz</p>
                   </div>
                   <button
                     onClick={() => setMostrarMenuUsuario(false)}
@@ -487,8 +487,8 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
                     }}
                     className="w-full px-4 py-3 text-left text-gray-700 hover:bg-gray-50 flex items-center gap-3 transition-colors"
                   >
-                    <div className="w-8 h-8 rounded-full bg-[#106a37]/10 flex items-center justify-center">
-                      <FiUser className="w-4 h-4 text-[#106a37]" />
+                    <div className="w-8 h-8 rounded-full bg-[#ef4607]/10 flex items-center justify-center">
+                      <FiUser className="w-4 h-4 text-[#ef4607]" />
                     </div>
                     <div>
                       <p className="font-medium">Meu Perfil</p>
@@ -503,8 +503,8 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
                     }}
                     className="w-full px-4 py-3 text-left text-gray-700 hover:bg-gray-50 flex items-center gap-3 transition-colors"
                   >
-                    <div className="w-8 h-8 rounded-full bg-[#106a37]/10 flex items-center justify-center">
-                      <FiSettings className="w-4 h-4 text-[#106a37]" />
+                    <div className="w-8 h-8 rounded-full bg-[#ef4607]/10 flex items-center justify-center">
+                      <FiSettings className="w-4 h-4 text-[#ef4607]" />
                     </div>
                     <div>
                       <p className="font-medium">Configurações</p>
@@ -546,7 +546,7 @@ const Header = ({ onToggleMenu, isMenuOpen }) => {
               onChange={handleBusca}
               onKeyPress={handleKeyPress}
               placeholder="Digite para buscar..."
-              className="w-full pl-10 pr-10 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#106a37] focus:border-transparent transition-all"
+              className="w-full pl-10 pr-10 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#ef4607] focus:border-transparent transition-all"
             />
             <button
               onClick={limparBusca}

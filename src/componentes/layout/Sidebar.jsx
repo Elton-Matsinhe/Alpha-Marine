@@ -41,18 +41,14 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
         } ${isOpen ? 'w-64' : 'lg:w-20'}`}
       >
         <div className="flex flex-col h-full">
-          {/* Header do Sidebar */}
-          <div className={`flex items-center ${isOpen ? 'justify-between p-6' : 'justify-center py-6'} border-b border-gray-200`}>
+          {/* Header do Sidebar - Logo centralizado e maior */}
+          <div className={`flex items-center ${isOpen ? 'justify-center p-6 relative' : 'justify-center py-6'} border-b border-gray-200`}>
             {isOpen ? (
               <>
-                <div className="flex items-center gap-3">
-                  <img src={logo} alt="Logo" className="w-10 h-10 object-contain" />
-                  <div>
-                    <h2 className="font-bold text-lg text-gray-800">Cartão Digital</h2>
-                    <p className="text-xs text-gray-500">Sistema de Gestão</p>
-                  </div>
+                <div className="flex items-center justify-center flex-1">
+                  <img src={logo} alt="Alpha Marine" className="w-30 h-30 object-contain" />
                 </div>
-                <div className="flex items-center gap-1">
+                <div className="absolute right-2 top-1/2 -translate-y-1/2 flex items-center gap-1">
                   <button
                     onClick={toggleSidebar}
                     className="hidden lg:flex p-2 rounded-lg hover:bg-gray-100 transition-colors"
@@ -71,7 +67,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
               </>
             ) : (
               <>
-                <img src={logo} alt="Logo" className="w-8 h-8 object-contain" />
+                <img src={logo} alt="Alpha Marine" className="w-14 h-14 object-contain" />
                 <button
                   onClick={toggleSidebar}
                   className="absolute -right-3 top-7 hidden lg:flex items-center justify-center w-6 h-6 bg-white rounded-full border border-gray-300 shadow-md hover:shadow-lg transition-all"
@@ -98,12 +94,12 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
                         to={item.to}
                         className={`flex items-center justify-center p-3 rounded-lg transition-all group ${
                           isActive
-                            ? 'bg-gradient-to-r from-[#106a37] to-[#0d5a2c] text-white shadow-lg'
-                            : 'text-gray-700 hover:bg-gray-100'
+                            ? 'bg-[#ef4607] text-white shadow-lg'
+                            : 'text-gray-700 hover:bg-[#ef4607]/10 hover:text-[#ef4607]'
                         }`}
                         title={item.label}
                       >
-                        <Icon className={`w-5 h-5 ${isActive ? 'text-white' : 'text-gray-500 group-hover:text-[#106a37]'}`} />
+                        <Icon className={`w-5 h-5 ${isActive ? 'text-white' : 'text-gray-500 group-hover:text-[#ef4607]'}`} />
                       </Link>
                     </li>
                   );
@@ -121,11 +117,11 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
                       }}
                       className={`flex items-center gap-3 px-4 py-3 rounded-lg transition-all group ${
                         isActive
-                          ? 'bg-gradient-to-r from-[#106a37] to-[#0d5a2c] text-white shadow-lg'
-                          : 'text-gray-700 hover:bg-gray-100'
+                          ? 'bg-[#ef4607] text-white shadow-lg'
+                          : 'text-gray-700 hover:bg-[#ef4607]/10 hover:text-[#ef4607]'
                       }`}
                     >
-                      <Icon className={`w-5 h-5 ${isActive ? 'text-white' : 'text-gray-500 group-hover:text-[#106a37]'}`} />
+                      <Icon className={`w-5 h-5 ${isActive ? 'text-white' : 'text-gray-500 group-hover:text-[#ef4607]'}`} />
                       <div className="flex-1">
                         <div className="font-medium">{item.label}</div>
                         {/* Texto da info com cor branca apenas quando ativo */}
@@ -147,7 +143,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
           {/* Footer do Sidebar (apenas quando aberto) */}
           {isOpen && (
             <div className="p-4 border-t border-gray-200">
-              <div className="bg-gradient-to-r from-[#106a37]/10 to-[#0d5a2c]/10 rounded-lg p-4">
+              <div className="bg-[#ef4607]/10 rounded-lg p-4">
                 <p className="text-sm font-medium text-gray-800 mb-1">
                   Sistema de Cartão Digital
                 </p>
